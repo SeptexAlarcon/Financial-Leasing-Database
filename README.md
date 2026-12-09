@@ -39,16 +39,16 @@ Las entidades se agrupan en:
 Financial-Leasing-Database/
 ├── README.md
 └── sql/
-    ├── PROYECTO_FINAL_DDL.sql
-    └── PROYECTO_FINAL_DML.sql
+    ├── esquema_leasing_financiero.sql
+    └── datos_ejemplo_leasing.sql
 ```
 
 ## Cómo ejecutar los scripts
 
 En un esquema de **Oracle Database** con permisos para crear tablas e insertar datos:
 
-1. Ejecutar `sql/PROYECTO_FINAL_DDL.sql` para crear las tablas y sus relaciones.
-2. Ejecutar `sql/PROYECTO_FINAL_DML.sql` para cargar los registros de ejemplo.
+1. Ejecutar `sql/esquema_leasing_financiero.sql` para crear las tablas y sus relaciones.
+2. Ejecutar `sql/datos_ejemplo_leasing.sql` para cargar los registros de ejemplo.
 3. Revisar las tablas `LEA_*` y ejecutar consultas SQL para explorar las relaciones.
 
 Ejemplo de consulta:
